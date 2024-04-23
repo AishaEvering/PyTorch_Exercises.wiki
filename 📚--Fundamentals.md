@@ -1,4 +1,4 @@
-## 📚 [Fundamentals (Tensors)](https://github.com/AishaEvering/PyTorch_Exercises/blob/main/00_pytorch_fundamentals_exercises.ipynb)
+[Fundamentals (Tensors) Notebook](https://github.com/AishaEvering/PyTorch_Exercises/blob/main/00_pytorch_fundamentals_exercises.ipynb)
    * **📄 Description**
 
      I did these exercises to solidify the basics of working with Tensors.
